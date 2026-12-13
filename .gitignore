@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.netlify/
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+next-env.d.ts
+playwright-report/
+test-results/
+.DS_Store
