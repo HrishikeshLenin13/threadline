@@ -14,7 +14,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch{}`,
+            __html: `for(const node of [...document.head.childNodes]){if(node.nodeType===3&&!node.textContent.trim())node.remove()}try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch{}`,
           }}
         />
       </head>
