@@ -179,7 +179,7 @@ dialog,
 .mobile {
   display: none;
 }
-[data-theme="dark"] .theme .day {
+:where([data-theme="dark"]) .theme .day {
   display: block;
 }
 input,

@@ -487,13 +487,18 @@ export default function Feed({
   const nav = (
     <>
       <Link
+        aria-label="Feed"
         className={"navlink " + (!profile && !liked ? "selected" : "")}
         href="/"
       >
         <House />
         <span>Feed</span>
       </Link>
-      <Link className={"navlink " + (liked ? "selected" : "")} href="/?liked=1">
+      <Link
+        aria-label="Liked"
+        className={"navlink " + (liked ? "selected" : "")}
+        href="/?liked=1"
+      >
         <Heart />
         <span>Liked</span>
       </Link>
@@ -507,6 +512,7 @@ export default function Feed({
       </button>
       <Link
         href={href(me)}
+        aria-label="Profile"
         className={"navlink " + (profile === userId ? "selected" : "")}
       >
         <UserRound />

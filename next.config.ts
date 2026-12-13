@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 export default {
   devIndicators: false,
   turbopack: { root: process.cwd() },
+  outputFileTracingRoot: process.cwd(),
   poweredByHeader: false,
   async headers() {
     return [
