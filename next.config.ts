@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 export default {
   devIndicators: false,
+  turbopack: { root: process.cwd() },
   poweredByHeader: false,
   async headers() {
     return [
