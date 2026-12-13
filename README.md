@@ -2,7 +2,7 @@
 
 A text-only community feed built with Next.js, TypeScript and PostgreSQL. Read the latest conversations, publish a post, leave a comment, like a post or open a member’s profile. Search filters the current view by author or text.
 
-**Deployment status** · Configured for Netlify. Publication is pending.
+[**Open Threadline on Netlify**](https://threadline-137.netlify.app/)
 
 ![Desktop feed in light mode](docs/desktop.png)
 
@@ -65,4 +65,4 @@ With Chrome already installed, run `PW_CHANNEL=chrome npm test` in place of the 
 
 Import this repository from GitHub on a Netlify Free team. Choose `main` and the repository root. The checked-in `netlify.toml` specifies Node 22, `npm run build` and `.next`. Use Netlify’s Next.js runtime. Add **DATABASE_URL** to the site environment before deploying and ensure it is available to functions. Never prefix it with NEXT_PUBLIC_. The existing Threadline Neon database is already migrated and seeded. A new database needs the migration and seed commands above once.
 
-After deployment, test the HTTPS address in a private browser window. Sign in as each reviewer, create a disposable post, edit it from the second account, refresh and remove it. Check the site again after the database has been idle. Update the deployment status above with the live URL. Keep demo passwords out of the repository.
+After deployment, test the HTTPS address in a private browser window. Sign in as each reviewer, create a disposable post, edit it from the second account, refresh and remove it. Check the site again after the database has been idle. Keep demo passwords out of the repository.
